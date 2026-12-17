@@ -165,7 +165,8 @@ const tabLabelKey = (id) => `aboutTab${id.charAt(0).toUpperCase() + id.slice(1)}
 const STATS = ['1', '2', '3']
 const PROPS = ['1', '2', '3']
 const RECORDS = ['1', '2', '3', '4']
-const TIMELINE = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']
+// Display order, by date. Keys 12-14 were added later and slot in between.
+const TIMELINE = ['1', '2', '3', '4', '5', '6', '7', '12', '8', '9', '13', '14', '10']
 
 // Komatsu, Miyamoto and Iimura, in that order. `major` is
 // shown as its own line under the role — every member is a student, so

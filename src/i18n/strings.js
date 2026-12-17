@@ -666,12 +666,12 @@ const strings = {
       '\u201CIt is somewhat absurd that we do not know enough about the washi we use every single day.\u201D',
     aboutLuisaQuoteAttr: '\u2014 Luisa, paper conservator (overseas)',
     aboutLuisaAfter:
-      'People around the world want to learn about washi. But few can teach it, and the ways in to learn are few. Needing the right information and being unable to get it \u2014 that is the pattern every conversation confirmed.\n\nWe decided that closing this gap is urgent \u2014 and that we could be the ones to do it.',
+      'In our survey of 97 conservators overseas, 62% said they are sometimes unsure about the washi they have on hand.\n\nPeople around the world want to learn about washi. But few can teach it, and the ways in to learn are few. Needing the right information and being unable to get it \u2014 that is the pattern every conversation confirmed.\n\nWe decided that closing this gap is urgent \u2014 and that we could be the ones to do it.',
 
     aboutSolutionEyebrow: 'What we do',
     aboutSolutionTitle: 'When knowledge reaches them, demand follows.',
     aboutSolutionBody:
-      'Our work is simple in principle: deliver the scientific information and education that overseas paper conservators need to select and use washi correctly.\n\nIn partnership with Japanese conservation professionals, we create video-based educational content and physical sample materials, and bring that knowledge to the world. In return, we channel the demand and field feedback from conservators back to Japan\u2019s producing regions.\n\nEducation creates knowledge. Knowledge creates informed choices. Informed choices create demand. And that demand is what will keep washi a material people go on using.',
+      'Our work is simple in principle: deliver the scientific information and education that overseas paper conservators need to select and use washi correctly.\n\nIn partnership with Japanese conservation professionals, we create video-based educational content and physical sample materials, and bring that knowledge to the world. In return, we channel the demand and field feedback from conservators back to Japan\u2019s producing regions.\n\nWe are now prototyping a washi tasting card set. Each card holds a sheet of real washi. Players identify it by touch, light and sound, then check its fibre, method and origin. It is made for learning about paper, not for ordering it.\n\nEducation creates knowledge. Knowledge creates informed choices. Informed choices create demand. And that demand is what will keep washi a material people go on using.',
 
     aboutClosing:
       'A paper carried through 1,300 years.\nFor the next 100, real demand from around the world will open the way.',
@@ -710,12 +710,21 @@ const strings = {
     aboutTl9Desc: 'Attended the society’s 48th annual meeting in Yamagata. Spoke with many professionals, received endorsement for our work, and opened doors for future interviews.',
     aboutTl10Date: 'Oct 2025 — present',
     aboutTl10Title: 'Ongoing research & dialogue',
-    aboutTl10Desc: 'Over 20 in-depth conversations with overseas conservators, 100+ survey responses from conservators abroad, 30 from washi workshops, and 30+ online interviews with washi producers — accumulated step by step.',
+    aboutTl10Desc: 'Over 20 in-depth conversations with overseas conservators, about 100 survey responses from conservators abroad, 30 from washi workshops, and 30+ online interviews with washi producers — accumulated step by step.',
+    aboutTl12Date: 'April 2026',
+    aboutTl12Title: 'Survey of 97 conservators overseas',
+    aboutTl12Desc: 'The responses led us to move from our original database idea to materials for learning about washi.',
+    aboutTl13Date: 'November 2026',
+    aboutTl13Title: 'Training session in Kyoto',
+    aboutTl13Desc: 'Iimura attended.',
+    aboutTl14Date: 'December 2026',
+    aboutTl14Title: 'First washi tasting cards',
+    aboutTl14Desc: 'We made a first prototype using 13 kinds of washi we had on hand.',
     aboutRecordEyebrow: 'By the numbers',
     aboutRecordTitle: 'Facts and voices gathered from the field.',
     aboutRecord1Value: '20+',
     aboutRecord1Label: 'In-depth conversations with overseas conservators',
-    aboutRecord2Value: '130+',
+    aboutRecord2Value: '~130',
     aboutRecord2Label: 'Survey responses collected',
     aboutRecord3Value: '~10',
     aboutRecord3Label: 'Washi workshop visits & interviews',
@@ -745,7 +754,7 @@ const strings = {
     aboutMember2Role: 'Co-founder / International relations',
     aboutMember2Bio: 'She is drawn to washi as a material that draws out the full potential of the plants it is made from. She leads dialogue and relationship-building with conservators abroad and the team\u2019s external communication, and in 2026 visited conservation studios in the United Kingdom and Norway. She travels for fun, and her favourite plant is the Asiatic dayflower.',
     aboutMember3Role: 'Relations within Japan',
-    aboutMember3Bio: 'He analyzes the structure of traditional industries through an economic lens, distills the insights from field interviews into actionable findings, and handles WA-Chain’s outreach and external communication.',
+    aboutMember3Bio: 'Experienced in backing calligraphy works from years in a school calligraphy club, Iimura draws on a knowledge of traditional crafts to build relationships within Japan and to plan projects. In 2026, Iimura attended the annual meeting of the Japan Society for the Conservation of Cultural Property and a training session in Kyoto.',
 
     aboutMeta: 'WA-Chain \u00B7 Hokkaido University student team \u00B7 Founded October 2025 \u00B7 Sapporo, Japan',
     aboutContactLabel: 'Get in touch:',
@@ -1417,17 +1426,17 @@ const strings = {
     aboutLuisaEyebrow: '現場の声',
     aboutLuisaTitle: '「使っているのに、知らない」という声。',
     aboutLuisaBody:
-      '私たちは国内外の修復師・研究者・産地の職人に、継続的にヒアリングを重ねてきました。海外の修復現場で繰り返し聞こえてきたのは、和紙を日常的に使いながら、その性質を体系的に学ぶ機会がないという声です。\n\n日本で開かれる保存修復ワークショップは受け入れ人数が限られ、抽選に何年も通らない修復師もいます。渡航には大きな経済的負担もかかります。',
+      '私たちは国内外の修復士・研究者・産地の職人に、継続的にヒアリングを重ねてきました。海外の修復現場で繰り返し聞こえてきたのは、和紙を日常的に使いながら、その性質を体系的に学ぶ機会がないという声です。\n\n日本で開かれる保存修復ワークショップは受け入れ人数が限られ、抽選に何年も通らない修復士もいます。渡航には大きな経済的負担もかかります。',
     aboutLuisaQuote:
       '「私たちが毎日使っている和紙について、私たちが十分に知らないというのは、いささかおかしいことです」',
-    aboutLuisaQuoteAttr: '——Luisa（海外紙製文化財修復師）',
+    aboutLuisaQuoteAttr: '——Luisa（海外紙製文化財修復士）',
     aboutLuisaAfter:
-      '和紙を学びたい人は、世界中にいます。しかし伝えられる人は少なく、学ぶ手段も限られている。正しい情報を必要としているのに、得られない——それが、対話を重ねるほどはっきりしてきた構造でした。\n\n私たちは、この知識のギャップを埋める存在になることが急務だと考えました。',
+      '海外の修復士へのアンケートでは、97人のうち62%が「手元の和紙に確信を持てないことがある」と答えました。\n\n和紙を学びたい人は、世界中にいます。しかし伝えられる人は少なく、学ぶ手段も限られている。正しい情報を必要としているのに、得られない——それが、対話を重ねるほどはっきりしてきた構造でした。\n\n私たちは、この知識のギャップを埋める存在になることが急務だと考えました。',
 
     aboutSolutionEyebrow: '私たちの取り組み',
     aboutSolutionTitle: '知識を届ければ、需要が生まれる。',
     aboutSolutionBody:
-      '海外の紙製文化財修復師が、和紙をどのように選び、どう使えばよいのか——その判断に必要な科学的情報と教育を届けること。それが、WA-Chainの事業です。\n\n日本の修復のプロフェッショナルと協業し、映像教材と実物サンプルを通じて正しい知識を世界中の修復師へ届けます。そして、海外から届く需要と現場の声を、和紙の産地へ還します。\n\n教育が知識を生み、知識が正しい選択を生み、正しい選択が需要を生む。その需要が、和紙をこれからも長く使われ続ける素材として支えていくと、私たちは信じています。',
+      '海外の紙製文化財修復士が、和紙をどのように選び、どう使えばよいのか——その判断に必要な科学的情報と教育を届けること。それが、WA-Chainの事業です。\n\n日本の修復のプロフェッショナルと協業し、映像教材と実物サンプルを通じて正しい知識を世界中の修復士へ届けます。そして、海外から届く需要と現場の声を、和紙の産地へ還します。\n\nいま試作しているのが「利き和紙カード」です。本物の和紙を挟んだカードを、手触りや光、音を頼りに見分け、原料・製法・産地を確かめます。紙を買うための見本帳ではなく、紙を学ぶための教材です。\n\n教育が知識を生み、知識が正しい選択を生み、正しい選択が需要を生む。その需要が、和紙をこれからも長く使われ続ける素材として支えていくと、私たちは信じています。',
 
     aboutClosing: '1300年つないできた紙を。\n次の100年は、世界からの確かな需要が、その道をひらく。',
 
@@ -1465,12 +1474,21 @@ const strings = {
     aboutTl9Desc: '山形市で開催された文化財保存修復学会 第48回大会に参加しました。多くの修復のプロフェッショナルと対話し、活動への賛同と今後のヒヤリング協力の約束をいただきました。',
     aboutTl10Date: '2025年10月〜現在',
     aboutTl10Title: '継続的な調査と対話',
-    aboutTl10Desc: '海外修復師20名超との直接対話、100件超の海外修復師アンケート、30件の和紙工房アンケート、30件超のオンラインヒヤリングを、一つひとつ積み重ねてきました。',
+    aboutTl10Desc: '海外修復士20名超との直接対話、約100件の海外修復士アンケート、30件の和紙工房アンケート、30件超のオンラインヒヤリングを、一つひとつ積み重ねてきました。',
+    aboutTl12Date: '2026年4月',
+    aboutTl12Title: '海外の修復士97人へのアンケート',
+    aboutTl12Desc: '回答をもとに、当初のデータベースの構想から、和紙を学ぶための教材づくりへ方向を変えました。',
+    aboutTl13Date: '2026年11月',
+    aboutTl13Title: '京都の研修会に参加',
+    aboutTl13Desc: '飯村が参加しました。',
+    aboutTl14Date: '2026年12月',
+    aboutTl14Title: '利き和紙カードを試作',
+    aboutTl14Desc: '手持ちの和紙13種類で、最初の試作をつくりました。',
     aboutRecordEyebrow: '数字で見る活動',
     aboutRecordTitle: '現場から集めた、事実と声。',
     aboutRecord1Value: '20人超',
-    aboutRecord1Label: '海外修復師との直接対話',
-    aboutRecord2Value: '130件超',
+    aboutRecord1Label: '海外修復士との直接対話',
+    aboutRecord2Value: '約130件',
     aboutRecord2Label: '集めたアンケート回答',
     aboutRecord3Value: '約10件',
     aboutRecord3Label: '和紙工房への訪問・ヒヤリング',
@@ -1486,7 +1504,7 @@ const strings = {
     aboutGallery6Cap: 'NTNUの授業でのWA-Chainピッチ（ノルウェー）',
     aboutFindingsTitle: '現場から浮かび上がった、5つの課題。',
     aboutFindingsBody:
-      '数百時間におよぶ調査と対話のなかで、繰り返し浮かび上がった課題があります。\n\n1. 和紙の後継者が深刻に不足していること。\n2. 原料の楮農家が減少し、海外産原料への代替が進んでいること。\n3. 流通のロット制約により、多品種の和紙を海外へ届けにくいこと。\n4. 和紙の科学的情報が、海外の修復現場まで届いていないこと。\n5. 十分な知識がないまま、修復師が和紙を「なんとなく」選んでしまっていること。\n\n私たちは「海外にも十分に情報が広まり、和紙が真価を発揮する場面が増えて、もっと多く使われるようになれば、これからも末永く使われ続けるものとして和紙を維持していける」と考え、海外における和紙の利用しやすさを高めることに、すべてのリソースを集中しています。',
+      '数百時間におよぶ調査と対話のなかで、繰り返し浮かび上がった課題があります。\n\n1. 和紙の後継者が深刻に不足していること。\n2. 原料の楮農家が減少し、海外産原料への代替が進んでいること。\n3. 流通のロット制約により、多品種の和紙を海外へ届けにくいこと。\n4. 和紙の科学的情報が、海外の修復現場まで届いていないこと。\n5. 十分な知識がないまま、修復士が和紙を「なんとなく」選んでしまっていること。\n\n私たちは「海外にも十分に情報が広まり、和紙が真価を発揮する場面が増えて、もっと多く使われるようになれば、これからも末永く使われ続けるものとして和紙を維持していける」と考え、海外における和紙の利用しやすさを高めることに、すべてのリソースを集中しています。',
 
     // About——メンバータブ
     aboutTeamTitle: '同じ志を持つ、3人の学生。',
@@ -1500,7 +1518,7 @@ const strings = {
     aboutMember2Role: '発起人 / 海外とのつながり',
     aboutMember2Bio: '和紙の、植物のポテンシャルが最大限に活かされているところに魅了されています。現在は、海外の修復士の方々との対話・関係構築と対外的な発信を担当しており、2026年にはイギリスとノルウェーの修復工房を訪問しました。趣味は旅行、好きな植物はツユクサです。',
     aboutMember3Role: '国内とのつながり',
-    aboutMember3Bio: '伝統産業の構造を経済学の視点で分析。現場ヒヤリングの整理と示唆の抽出に加え、チームのアウトリーチ（対外発信・連携）を担当しています。',
+    aboutMember3Bio: '書道部で作品の裏打ちを重ねた経験があり、伝統工芸の知識を生かして、国内の方々との関係づくりと企画を担当しています。2026年には文化財保存修復学会の大会と、京都で開かれた研修会に参加しました。',
 
     aboutMeta: 'WA-Chain（ワーチェイン）｜北海道大学 学生チーム｜設立 2025年10月｜北海道札幌市',
     aboutContactLabel: 'お問い合わせ：',

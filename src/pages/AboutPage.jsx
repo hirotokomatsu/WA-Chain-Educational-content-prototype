@@ -14,7 +14,7 @@ const img = (name) => encodeURI(`/images/hero/${name}`)
 // the first face you meet should never prompt "why those two?".
 const HERO_IMG = {
   src: img('team-photo-2026-stairs.jpg'),
-  alt: 'The four members of WA-Chain on a staircase, one holding a sheet of washi',
+  alt: 'Members of WA-Chain on a staircase, one holding a sheet of washi',
 }
 const MAKING_IMG = { src: img('メンバーが和紙を漉く様子.jpg'), alt: 'WA-Chain members forming washi sheets by hand' }
 const CRISIS_IMG = { src: img('楮の畑を上から見た写真.jpg'), alt: 'A kōzo field in a misty mountain village' }
@@ -39,7 +39,7 @@ const PITCH_IMG = {
 // Group shot that opens the team tab, above the individual member cards.
 const TEAM_IMG = {
   src: img('team-photo-2026.jpg'),
-  alt: 'The four WA-Chain members standing together, each holding a roll of washi',
+  alt: 'WA-Chain members standing together, each holding a roll of washi',
 }
 
 const WASHI_HIST_IMG = {
@@ -80,7 +80,7 @@ const TL_IMAGES = {
   2: [
     {
       src: img('みらい創造ワークショップ10万円.jpg'),
-      alt: 'The four members receiving the ¥100,000 Special Prize on stage at the Mirai Sōzō Workshop',
+      alt: 'The team receiving the ¥100,000 Special Prize on stage at the Mirai Sōzō Workshop',
       // Faces sit around a third of the way down a tall frame; the default
       // centred crop lands on the award board and cuts them off.
       focusY: '30%',
@@ -167,21 +167,10 @@ const PROPS = ['1', '2', '3']
 const RECORDS = ['1', '2', '3', '4']
 const TIMELINE = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']
 
-// Top row is Ezaki and Komatsu; Miyamoto and Iimura follow. `major` is
+// Komatsu, Miyamoto and Iimura, in that order. `major` is
 // shown as its own line under the role — every member is a student, so
 // the field they study is part of who is speaking.
 const MEMBERS = [
-  {
-    name: '江崎 祥史',
-    reading: 'えざき よしふみ',
-    majorKey: 'aboutMember4Major',
-    photo: img('member-ezaki-2026.jpg'),
-    track: 'foundations',
-    key: '4',
-    links: [
-      { network: 'linkedin', url: 'https://www.linkedin.com/in/%E7%A5%A5%E5%8F%B2-%E6%B1%9F%E5%B4%8E-entre/' },
-    ],
-  },
   {
     name: '小松 洋翔',
     reading: 'こまつ ひろと',

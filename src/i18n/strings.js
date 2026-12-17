@@ -598,7 +598,7 @@ const strings = {
     aboutEyebrow: 'About WA-Chain',
     aboutHeadline: 'For 1,300-year-old paper,\nthe next 100 years.',
     aboutLede:
-      'WA-Chain is a four-person student team at Hokkaido University.\nWe carry the science of washi to conservation studios abroad, so that the demand returning to Japan\u2019s producing regions rests on knowing the material.',
+      'WA-Chain is a three-person student team at Hokkaido University.\nWe carry the science of washi to conservation studios abroad, so that the demand returning to Japan\u2019s producing regions rests on knowing the material.',
 
     aboutPagerLabel: 'Move between sections',
     aboutPagerPrev: 'Previous',
@@ -621,7 +621,7 @@ const strings = {
     aboutOriginEyebrow: 'Origin',
     aboutOriginTitle: 'Ten years of hands on washi.',
     aboutOriginBody:
-      'WA-Chain founder Hiroto Komatsu first picked up a calligraphy brush at the age of seven. Four years as a student, six years in his school calligraphy club \u2014 for a full decade, he worked with washi every day through brush and ink.\n\nThe soft texture of hanshi, the way ink seeps into the fibres, the translucent beauty of the sheet held up to light. Washi was not just a material; it was woven into his everyday life.\n\nThat is why, when he learned how close the washi industry is to disappearing, the urgency hit harder than most. \u201CThe washi I love could be gone within a hundred years.\u201D That fear is where everything began.',
+      'WA-Chain co-founder Hiroto Komatsu first picked up a calligraphy brush at the age of seven. Four years as a student, six years in his school calligraphy club \u2014 for a full decade, he worked with washi every day through brush and ink.\n\nThe soft texture of hanshi, the way ink seeps into the fibres, the translucent beauty of the sheet held up to light. Washi was not just a material; it was woven into his everyday life.\n\nThat is why, when he learned how close the washi industry is to disappearing, the urgency hit harder than most. \u201CThe washi I love could be gone within a hundred years.\u201D That fear is where everything began.',
 
     aboutCrisisEyebrow: 'The hard reality',
     aboutCrisisTitle: 'What holds the industry up today is devotion, more than the market.',
@@ -683,7 +683,7 @@ const strings = {
     aboutTlReadReport: 'Read the full report',
     aboutTl1Date: 'October 2025',
     aboutTl1Title: 'Team formed',
-    aboutTl1Desc: 'Driven by Komatsu\u2019s personal connection to washi, Komatsu and Miyamoto started WA-Chain as a pair. Iimura joined in November, then Ezaki, bringing the team to four.',
+    aboutTl1Desc: 'Driven by Komatsu\u2019s personal connection to washi, Komatsu and Miyamoto started WA-Chain as a pair. Iimura joined in November.',
     aboutTl2Date: 'December 2025',
     aboutTl2Title: 'Mirai S\u014Dz\u014D Workshop \u2014 Special Prize',
     aboutTl2Desc: 'Won the Special Prize at a business contest co-hosted by SCSK Hokkaido and Hokkaido University, receiving \u00A5100,000 in funding and ongoing technical mentorship.',
@@ -734,21 +734,18 @@ const strings = {
       'Across hundreds of hours of research and dialogue, the same issues surfaced again and again:\n\n1. Washi has a critical shortage of successors.\n2. K\u014Dzo farmers are declining, and foreign-sourced raw materials are filling the gap.\n3. Distribution lot constraints make it hard to send diverse washi varieties overseas.\n4. Scientific data about washi does not reach conservators abroad.\n5. Without sufficient knowledge, conservators select and use washi by guesswork.\n\nWe believe that if the information reaches people abroad, the occasions where washi shows its real worth will multiply, it will be used more widely, and it can be sustained as something that goes on being used far into the future. That is why we focus on making washi easier to understand and use abroad.',
 
     // About \u2014 Team tab
-    aboutTeamTitle: 'Four students, one shared conviction.',
+    aboutTeamTitle: 'Three students, one shared conviction.',
     aboutTeamLede:
       'WA-Chain was born in October 2025 from Hiroto Komatsu\u2019s personal connection to washi and his alarm at the industry\u2019s decline. A plant scientist who studies washi\u2019s raw materials, and economists who analyze traditional industry structures, came together \u2014 each contributing a different expertise to a shared mission.',
     aboutMember1Major: 'Faculty of Economics, Hokkaido University — business administration',
     aboutMember2Major: 'Faculty of Agriculture, Hokkaido University — plant physiology',
     aboutMember3Major: 'Faculty of Economics, Hokkaido University',
-    aboutMember4Major: 'Faculty of Economics, Hokkaido University',
-    aboutMember1Role: 'Founder',
-    aboutMember1Bio: 'Ten years of calligraphy \u2014 he began at seven and spent six years in his school calligraphy club. On learning how far an industry he had grown up close to had declined, he saw washi\u2019s future in conservation, where function is what counts, and founded WA-Chain. He works toward a future in which everyone in the washi industry is needed more than they are today.',
-    aboutMember2Role: 'Deputy lead / Partnerships and Communications',
+    aboutMember1Role: 'Co-founder / Business design',
+    aboutMember1Bio: 'Ten years of calligraphy \u2014 he began at seven and spent six years in his school calligraphy club. On learning how far an industry he had grown up close to had declined, he saw washi\u2019s future in conservation, where function is what counts, and started WA-Chain together with Miyamoto. He works toward a future in which everyone in the washi industry is needed more than they are today.',
+    aboutMember2Role: 'Co-founder / International relations',
     aboutMember2Bio: 'She is drawn to washi as a material that draws out the full potential of the plants it is made from. She leads dialogue and relationship-building with conservators abroad and the team\u2019s external communication, and in 2026 visited conservation studios in the United Kingdom and Norway. She travels for fun, and her favourite plant is the Asiatic dayflower.',
-    aboutMember3Role: 'Outreach lead',
-    aboutMember3Bio: 'He analyzes the structure of traditional industries through an economic lens, distills the insights from field interviews into actionable findings, and leads WA-Chain’s outreach and external communication.',
-    aboutMember4Role: 'Team lead',
-    aboutMember4Bio: 'Deeply interested in traditional culture and the arts. As team lead he drives planning and execution, and provides the momentum that carries the project through to delivery.',
+    aboutMember3Role: 'Relations within Japan',
+    aboutMember3Bio: 'He analyzes the structure of traditional industries through an economic lens, distills the insights from field interviews into actionable findings, and handles WA-Chain’s outreach and external communication.',
 
     aboutMeta: 'WA-Chain \u00B7 Hokkaido University student team \u00B7 Founded October 2025 \u00B7 Sapporo, Japan',
     aboutContactLabel: 'Get in touch:',
@@ -1357,7 +1354,7 @@ const strings = {
     aboutEyebrow: 'WA-Chainについて',
     aboutHeadline: '1300年の紙を、\n次の100年へつなぐ。',
     aboutLede:
-      'WA-Chainは、北海道大学の学生4名によるチームです。\n和紙の科学的な情報を海外の文化財修復の現場へ届け、正しい知識に裏打ちされた需要を、産地へ還すことを目指しています。',
+      'WA-Chainは、北海道大学の学生3名によるチームです。\n和紙の科学的な情報を海外の文化財修復の現場へ届け、正しい知識に裏打ちされた需要を、産地へ還すことを目指しています。',
 
     aboutPagerLabel: 'セクション間の移動',
     aboutPagerPrev: '前のセクション',
@@ -1380,7 +1377,7 @@ const strings = {
     aboutOriginEyebrow: '原点',
     aboutOriginTitle: '10年間、和紙に触れ続けた手で。',
     aboutOriginBody:
-      '創設者の小松洋翔が初めて筆を握ったのは、7歳の頃でした。習い事として4年、中学・高校の書道部で6年——合計10年間、墨と筆を通じて和紙に触れ続けてきました。\n\n半紙の柔らかな手触り、墨が繊維に沁み込む感覚、光に透かしたときの繊維の美しさ。和紙は「素材」としてだけでなく、日常に深く根づいた存在でした。\n\nだからこそ、和紙産業の現実を知ったときの危機感は、人一倍のものでした。大好きな和紙が、このままでは100年後にはなくなってしまうかもしれない——その焦燥が、すべての出発点です。',
+      '発起人の小松洋翔が初めて筆を握ったのは、7歳の頃でした。習い事として4年、中学・高校の書道部で6年——合計10年間、墨と筆を通じて和紙に触れ続けてきました。\n\n半紙の柔らかな手触り、墨が繊維に沁み込む感覚、光に透かしたときの繊維の美しさ。和紙は「素材」としてだけでなく、日常に深く根づいた存在でした。\n\nだからこそ、和紙産業の現実を知ったときの危機感は、人一倍のものでした。大好きな和紙が、このままでは100年後にはなくなってしまうかもしれない——その焦燥が、すべての出発点です。',
 
     aboutCrisisEyebrow: '厳しい現実',
     aboutCrisisTitle: 'いま産業を支えているのは、市場よりも「想い」。',
@@ -1441,7 +1438,7 @@ const strings = {
     aboutTlReadReport: '活動報告を読む',
     aboutTl1Date: '2025年10月',
     aboutTl1Title: 'チーム結成',
-    aboutTl1Desc: '小松の和紙への原体験をきっかけに、小松と宮本の2名でWA-Chainを立ち上げました。11月に飯村、続いて江崎が加わり、4名体制になりました。',
+    aboutTl1Desc: '小松の和紙への原体験をきっかけに、小松と宮本の2名でWA-Chainを立ち上げました。11月には飯村が加わりました。',
     aboutTl2Date: '2025年12月',
     aboutTl2Title: 'みらい創造ワークショップ 特別賞受賞',
     aboutTl2Desc: 'SCSK北海道と北海道大学の共催ビジネスコンテストで特別賞を受賞。10万円の活動資金と、技術面での継続的なサポートをいただきました。',
@@ -1492,21 +1489,18 @@ const strings = {
       '数百時間におよぶ調査と対話のなかで、繰り返し浮かび上がった課題があります。\n\n1. 和紙の後継者が深刻に不足していること。\n2. 原料の楮農家が減少し、海外産原料への代替が進んでいること。\n3. 流通のロット制約により、多品種の和紙を海外へ届けにくいこと。\n4. 和紙の科学的情報が、海外の修復現場まで届いていないこと。\n5. 十分な知識がないまま、修復師が和紙を「なんとなく」選んでしまっていること。\n\n私たちは「海外にも十分に情報が広まり、和紙が真価を発揮する場面が増えて、もっと多く使われるようになれば、これからも末永く使われ続けるものとして和紙を維持していける」と考え、海外における和紙の利用しやすさを高めることに、すべてのリソースを集中しています。',
 
     // About——メンバータブ
-    aboutTeamTitle: '同じ志を持つ、4人の学生。',
+    aboutTeamTitle: '同じ志を持つ、3人の学生。',
     aboutTeamLede:
       'WA-Chainは2025年10月、小松洋翔の和紙への原体験と危機感から生まれました。和紙を生物学的に捕える研究者、伝統産業を経済学で分析する仲間が集まり、それぞれの専門性を持ち寄っています。',
     aboutMember1Major: '北海道大学 経済学部 経営学科',
     aboutMember2Major: '北海道大学 農学部（植物生理学専攻）',
     aboutMember3Major: '北海道大学 経済学部',
-    aboutMember4Major: '北海道大学 経済学部',
-    aboutMember1Role: '創設者',
-    aboutMember1Bio: '書道歴10年——7歳で書道をはじめ、中学高校6年間を書道部として過ごしました。とてもなじみ深い和紙産業の衰退を知り、保存修復という「機能性」の領域に和紙の未来を見出し、WA-Chainを創設。和紙産業に携わる全ての方が今まで以上に必要とされる未来を目指しています。',
-    aboutMember2Role: '副代表 / Partnerships and Communications',
+    aboutMember1Role: '発起人 / 事業の設計',
+    aboutMember1Bio: '書道歴10年——7歳で書道をはじめ、中学高校6年間を書道部として過ごしました。とてもなじみ深い和紙産業の衰退を知り、保存修復という「機能性」の領域に和紙の未来を見出し、宮本とともにWA-Chainを立ち上げました。和紙産業に携わる全ての方が今まで以上に必要とされる未来を目指しています。',
+    aboutMember2Role: '発起人 / 海外とのつながり',
     aboutMember2Bio: '和紙の、植物のポテンシャルが最大限に活かされているところに魅了されています。現在は、海外の修復士の方々との対話・関係構築と対外的な発信を担当しており、2026年にはイギリスとノルウェーの修復工房を訪問しました。趣味は旅行、好きな植物はツユクサです。',
-    aboutMember3Role: 'アウトリーチ統括',
-    aboutMember3Bio: '伝統産業の構造を経済学の視点で分析。現場ヒヤリングの整理と示唆の抽出に加え、チームのアウトリーチ（対外発信・連携）を統括しています。',
-    aboutMember4Role: 'チーム代表',
-    aboutMember4Bio: '伝統文化や芸術への深い関心があります。チームの代表として計画立案と実行を主導し、プロジェクトを実現に導く推進力を担っています。',
+    aboutMember3Role: '国内とのつながり',
+    aboutMember3Bio: '伝統産業の構造を経済学の視点で分析。現場ヒヤリングの整理と示唆の抽出に加え、チームのアウトリーチ（対外発信・連携）を担当しています。',
 
     aboutMeta: 'WA-Chain（ワーチェイン）｜北海道大学 学生チーム｜設立 2025年10月｜北海道札幌市',
     aboutContactLabel: 'お問い合わせ：',
